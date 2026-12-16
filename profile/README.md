@@ -9,5 +9,6 @@ Your repository stays plain Git. Dantelle adds what artists need on top: a visua
 It is in early development. Nothing is released yet.
 
 - Website: [dantelle.org](https://dantelle.org)
+- X: [@dantelle_org](https://x.com/dantelle_org)
 - Discord: [discord.gg/JTBM8bHxeK](https://discord.gg/JTBM8bHxeK)
 - E-mail: hello@dantelle.org
